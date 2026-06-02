@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "name": "Kambing Etawa Super",
+        "breed": "Etawa",
+        "category": "qurban",
+        "age": "2 Tahun",
+        "weight": "45 kg",
+        "price": 3500000,
+        "description": "Kambing Etawa super berkualitas tinggi dengan postur tubuh gagah dan bulu lebat. Cocok untuk qurban dengan berat ideal dan kondisi sehat prima. Telah divaksinasi dan diberi pakan berkualitas.",
+        "image": "/images/goat-1.jpg",
+        "features": [
+            "Sehat & Aktif",
+            "Sudah Divaksin",
+            "Surat Lengkap"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Kambing Jawa Randu",
+        "breed": "Jawa Randu",
+        "category": "qurban",
+        "age": "1.5 Tahun",
+        "weight": "38 kg",
+        "price": 2800000,
+        "description": "Kambing Jawa Randu pilihan dengan tubuh kokoh dan sehat. Sangat ideal untuk keperluan qurban. Dipelihara dengan standar peternakan modern.",
+        "image": "/images/goat-2.jpg",
+        "features": [
+            "Postur Kokoh",
+            "Pakan Premium",
+            "Siap Qurban"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Kambing Etawa Jantan",
+        "breed": "Etawa",
+        "category": "aqiqah",
+        "age": "1 Tahun",
+        "weight": "30 kg",
+        "price": 2200000,
+        "description": "Kambing Etawa jantan muda berkualitas untuk aqiqah anak laki-laki. Tubuh proporsional dengan bulu bersih dan terawat.",
+        "image": "/images/goat-3.jpg",
+        "features": [
+            "Jantan Muda",
+            "Bulu Terawat",
+            "Untuk Aqiqah"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Kambing Etawa Betina",
+        "breed": "Etawa",
+        "category": "aqiqah",
+        "age": "1 Tahun",
+        "weight": "28 kg",
+        "price": 2000000,
+        "description": "Kambing Etawa betina sehat untuk aqiqah. Dipelihara dengan baik di peternakan kami dengan pakan organik berkualitas tinggi.",
+        "image": "/images/goat-4.jpg",
+        "features": [
+            "Betina Sehat",
+            "Pakan Organik",
+            "Untuk Aqiqah"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Kambing Boer Premium",
+        "breed": "Boer",
+        "category": "qurban",
+        "age": "2.5 Tahun",
+        "weight": "55 kg",
+        "price": 5000000,
+        "description": "Kambing Boer premium import dengan bobot besar dan daging tebal. Pilihan terbaik untuk qurban premium. Rare breed dengan kualitas unggul.",
+        "image": "/images/goat-5.jpg",
+        "features": [
+            "Import Quality",
+            "Bobot Besar",
+            "Premium Grade"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Kambing Kacang Lokal",
+        "breed": "Kacang",
+        "category": "ternak",
+        "age": "8 Bulan",
+        "weight": "20 kg",
+        "price": 1500000,
+        "description": "Kambing Kacang lokal yang tahan penyakit dan mudah dipelihara. Cocok untuk pemula yang ingin memulai beternak kambing.",
+        "image": "/images/goat-6.jpg",
+        "features": [
+            "Tahan Penyakit",
+            "Mudah Dipelihara",
+            "Untuk Ternak"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Kambing PE Indukan",
+        "breed": "Peranakan Etawa",
+        "category": "ternak",
+        "age": "3 Tahun",
+        "weight": "42 kg",
+        "price": 3800000,
+        "description": "Kambing PE indukan produktif dengan riwayat melahirkan kembar. Investasi terbaik untuk peternakan kambing Anda.",
+        "image": "/images/goat-7.jpg",
+        "features": [
+            "Indukan Produktif",
+            "Riwayat Kembar",
+            "Investasi Bagus"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Kambing Saanen Perah",
+        "breed": "Saanen",
+        "category": "ternak",
+        "age": "2 Tahun",
+        "weight": "40 kg",
+        "price": 4500000,
+        "description": "Kambing Saanen penghasil susu terbaik. Produksi susu hingga 3 liter per hari. Ideal untuk usaha susu kambing etawa.",
+        "image": "/images/goat-8.jpg",
+        "features": [
+            "Penghasil Susu",
+            "3L/Hari",
+            "Usaha Susu"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Paket Aqiqah Laki-laki",
+        "breed": "Etawa Mix",
+        "category": "aqiqah",
+        "age": "1-1.5 Tahun",
+        "weight": "25-35 kg",
+        "price": 5500000,
+        "description": "Paket aqiqah lengkap untuk anak laki-laki (2 ekor kambing). Termasuk pemotongan, masak, dan pengantaran. Sesuai syariat Islam.",
+        "image": "/images/goat-9.jpg",
+        "features": [
+            "2 Ekor Kambing",
+            "Include Masak",
+            "Sesuai Syariat"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Kambing Gibas Jumbo",
+        "breed": "Gibas",
+        "category": "qurban",
+        "age": "2 Tahun",
+        "weight": "50 kg",
+        "price": 4200000,
+        "description": "Kambing Gibas jumbo dengan ekor tebal dan berat badan ideal. Pilihan favorit untuk qurban Idul Adha. Sehat dan gagah.",
+        "image": "/images/goat-10.jpg",
+        "features": [
+            "Ekor Tebal",
+            "Berat Ideal",
+            "Favorit Qurban"
+        ]
+    }
+]

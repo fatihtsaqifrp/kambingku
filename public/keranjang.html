@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Keranjang belanja KambingKu - Review pesanan kambing Anda.">
+    <title>Keranjang - KambingKu</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐐</text></svg>">
+</head>
+
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="/" class="navbar-brand" style="color:var(--primary-dark)">
+                <span class="brand-icon">🐐</span> KambingKu
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="/">Beranda</a>
+                <a href="/katalog.html">Katalog</a>
+                <a href="/kontak.html">Kontak</a>
+                <a href="/keranjang.html" class="nav-cart active" style="background:var(--primary);color:#fff;">
+                    🛒 Keranjang <span class="cart-count" style="display:none">0</span>
+                </a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span style="background:var(--text)"></span><span style="background:var(--text)"></span><span
+                    style="background:var(--text)"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>🛒 Keranjang Belanja</h1>
+            <p>Review pesanan kambing Anda sebelum checkout</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container cart-container" id="cartContainer">
+            <div class="cart-empty" id="cartEmpty" style="display:none;">
+                <div class="cart-empty-icon">🛒</div>
+                <p>Keranjang Anda masih kosong</p>
+                <a href="/katalog.html" class="btn btn-primary">Lihat Katalog</a>
+            </div>
+            <div id="cartContent" style="display:none;">
+                <div class="cart-items" id="cartItems"></div>
+                <div class="cart-summary" id="cartSummary">
+                    <h3>Ringkasan Pesanan</h3>
+                    <div class="cart-summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">Rp 0</span>
+                    </div>
+                    <div class="cart-summary-row">
+                        <span>Ongkos Kirim</span>
+                        <span style="color:var(--primary);font-weight:600;">GRATIS</span>
+                    </div>
+                    <div class="cart-summary-row cart-summary-total">
+                        <span>Total</span>
+                        <span id="totalPrice">Rp 0</span>
+                    </div>
+                    <button class="btn btn-gold" style="width:100%;justify-content:center;margin-top:20px;"
+                        onclick="checkout()">
+                        💬 Checkout via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none;padding:0;">
+                <p>&copy; 2026 KambingKu. All rights reserved.</p>
+                <div class="footer-social"><a href="#">📷</a><a href="#">💬</a><a href="#">📘</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/cart.js"></script>
+</body>
+
+</html>

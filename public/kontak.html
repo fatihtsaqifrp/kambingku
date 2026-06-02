@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hubungi KambingKu - Tanya harga, konsultasi, atau pesan kambing berkualitas.">
+    <title>Kontak Kami - KambingKu</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐐</text></svg>">
+</head>
+
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="/" class="navbar-brand" style="color:var(--primary-dark)">
+                <span class="brand-icon">🐐</span> KambingKu
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="/">Beranda</a>
+                <a href="/katalog.html">Katalog</a>
+                <a href="/kontak.html" class="active">Kontak</a>
+                <a href="/keranjang.html" class="nav-cart" style="background:var(--primary);color:#fff;">
+                    🛒 Keranjang <span class="cart-count" style="display:none">0</span>
+                </a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span style="background:var(--text)"></span><span style="background:var(--text)"></span><span
+                    style="background:var(--text)"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 class="animate-on-scroll">Hubungi Kami</h1>
+            <p class="animate-on-scroll delay-1">Kami siap membantu Anda memilih kambing terbaik</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="animate-left">
+                    <h2 style="margin-bottom:8px;color:var(--primary-dark);">Kirim Pesan</h2>
+                    <p style="color:var(--text-light);margin-bottom:32px;">Isi form di bawah ini dan kami akan segera
+                        menghubungi Anda.</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="08xx-xxxx-xxxx" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="email@contoh.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan *</label>
+                            <textarea id="message" name="message" placeholder="Tulis pesan Anda di sini..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">📩 Kirim
+                            Pesan</button>
+                    </form>
+                </div>
+                <div class="animate-right">
+                    <div class="contact-info-cards">
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📍</div>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Jl. Peternakan No. 88, Kec. Dramaga, Kab. Bogor, Jawa Barat 16680</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📞</div>
+                            <div>
+                                <h4>Telepon</h4>
+                                <p>+62 812-3456-7890</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@kambingku.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-icon">🕐</div>
+                            <div>
+                                <h4>Jam Operasional</h4>
+                                <p>Senin - Sabtu: 08:00 - 17:00<br>Minggu: 09:00 - 14:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none;padding:0;">
+                <p>&copy; 2026 KambingKu. All rights reserved.</p>
+                <div class="footer-social"><a href="#">📷</a><a href="#">💬</a><a href="#">📘</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/contact.js"></script>
+</body>
+
+</html>
